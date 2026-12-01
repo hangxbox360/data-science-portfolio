@@ -19,10 +19,14 @@ cleaning, honest model evaluation, and written conclusions.
 
 ทุกโปรเจกต์มาจาก **Google Colab ที่ผมทำไว้เอง** แล้วนำมารวมไว้ที่นี่ จัดให้เป็นระเบียบ อ่านง่าย และรันซ้ำได้
 
+> **Note:** Only these projects can be shown publicly. Much of my other data work is covered by confidentiality
+> agreements and cannot be shared.
+> หมายเหตุ: นำเสนอได้เพียงโปรเจกต์เหล่านี้ เพราะงานอื่นอีกหลายงานติดเงื่อนไขการรักษาความลับ
+
 | # | Original Colab notebook | Year |
 |:--:|:--|:--:|
 | 01 | [Lab1_LoansDataSet](https://colab.research.google.com/drive/1MhVq8nGuYpcJHtkcz5jnXqCCItIZkIco) | 2024 |
-| 02 | [Pandas Exercises](https://colab.research.google.com/drive/1HDA76v9rWiVPJjD6Wao4SxWo7JqYNBVs) | 2025 |
+| 02 | Pandas Exercises | 2025 |
 | 03 | [classification_exercise](https://colab.research.google.com/drive/14X-Tvi2K04lv7tZECV4RYPhGXP2oSV5o) | 2021 |
 | 04 | [ML (linear regression)](https://colab.research.google.com/drive/1JTrgXCa9iDnQK9mUGuafaswzuoKFN_3l) | 2024 |
 

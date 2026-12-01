@@ -11,6 +11,21 @@ Rewritten and extended from my earlier Colab work and teaching notebooks.
 | 03 | [Airline passenger satisfaction](03_airline_satisfaction_classification.ipynb) | Which passengers are satisfied, and what drives it? | Encoding, imputation, comparing 4 classifiers with 5-fold CV, confusion matrix, ROC, feature importance | Random forest 96% test accuracy; online boarding and wifi matter most |
 | 04 | [Advertising vs sales](04_advertising_regression.ipynb) | Where should the next advertising dollar go? | Simple / multiple regression, interaction terms, CV model selection, residual checks | CV R² 0.96 with TV × Radio interaction; radio gives ~4× the lift of TV at the median mix |
 
+## Where these projects come from
+
+All four projects come from **my own Google Colab notebooks** (2021–2025), written while studying and teaching.
+This repository collects them in one place and reorganizes them: one clear question per notebook, consistent data
+cleaning, honest model evaluation, and written conclusions.
+
+ทุกโปรเจกต์มาจาก **Google Colab ที่ผมทำไว้เอง** แล้วนำมารวมไว้ที่นี่ จัดให้เป็นระเบียบ อ่านง่าย และรันซ้ำได้
+
+| # | Original Colab notebook | Year |
+|:--:|:--|:--:|
+| 01 | [Lab1_LoansDataSet](https://colab.research.google.com/drive/1MhVq8nGuYpcJHtkcz5jnXqCCItIZkIco) | 2024 |
+| 02 | [Pandas Exercises](https://colab.research.google.com/drive/1HDA76v9rWiVPJjD6Wao4SxWo7JqYNBVs) | 2025 |
+| 03 | [classification_exercise](https://colab.research.google.com/drive/14X-Tvi2K04lv7tZECV4RYPhGXP2oSV5o) | 2021 |
+| 04 | [ML (linear regression)](https://colab.research.google.com/drive/1JTrgXCa9iDnQK9mUGuafaswzuoKFN_3l) | 2024 |
+
 ## Run it
 
 ```bash

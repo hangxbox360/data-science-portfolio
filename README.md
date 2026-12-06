@@ -9,7 +9,7 @@ For my research code on video violence detection and edge deployment, see the li
 
 | # | Notebook | Question | Skills shown | Result |
 |:--:|:--|:--|:--|:--|
-| 05 | [Pose-based action recognition](05_pose_action_recognition.ipynb) | Can body keypoints alone tell jump, kick, point, punch, run, stand and walk apart? | MediaPipe Pose Landmarker, OpenCV video I/O, keypoint normalisation, Conv1D + GRU + LSTM in PyTorch, leakage-free cross-view split, 3 seeds | 96.5% accuracy on a random clip split, but 86.2% (joints) / 83.8% (all features) on an unseen camera view: the random split leaks |
+| 05 | [Pose-based action recognition](05_pose_action_recognition.ipynb) | Can body keypoints alone tell jump, kick, point, punch, run, stand and walk apart, and how few keypoints are enough? | MediaPipe Pose Landmarker, OpenCV video I/O, keypoint reduction and normalisation, Conv1D + GRU + LSTM in PyTorch, leakage-free cross-view split, 3 seeds | 12 joints (24 values / frame) beat all 33 landmarks with depth (99 values): 86.2% vs 84.2% on an unseen camera view; a random clip split would report 96.5% |
 | 06 | [Image processing with OpenCV](06_image_processing_opencv.ipynb) | Which classic filter fixes which image problem, and by how much? | Histogram equalisation / CLAHE, Sobel, Laplacian, FFT low-pass and notch filters, denoising, Haar wavelets, PSNR | Median filter 33.2 dB on salt-and-pepper (mean 24.5 dB); notch filter 19.1 → 38.5 dB on periodic noise |
 | 07 | [Grad-CAM in PyTorch](07_gradcam_pytorch.ipynb) | Where does a ResNet-50 look, and does that region matter? | Grad-CAM from scratch with hooks, class-specific maps, deletion test against random masks | 96% vs 2% of the heat on the cat for "cat" vs "espresso"; greying Grad-CAM regions cuts the score more than random in 3 of 4 images |
 
@@ -21,6 +21,8 @@ For my research code on video violence detection and edge deployment, see the li
 | 02 | [Kickstarter projects](02_kickstarter_eda.ipynb) | What makes a crowdfunding campaign succeed? | Date parsing, filtering, feature creation, `groupby`, pivot tables, charts | Success falls from 54% (goal < $1k) to 8% (goal > $100k) |
 | 03 | [Airline passenger satisfaction](03_airline_satisfaction_classification.ipynb) | Which passengers are satisfied, and what drives it? | Encoding, imputation, comparing 4 classifiers with 5-fold CV, confusion matrix, ROC, feature importance | Random forest 96% test accuracy; online boarding and wifi matter most |
 | 04 | [Advertising vs sales](04_advertising_regression.ipynb) | Where should the next advertising dollar go? | Simple / multiple regression, interaction terms, CV model selection, residual checks | CV R² 0.96 with TV × Radio interaction; radio gives ~4× the lift of TV at the median mix |
+
+The original notebooks behind 05 and an earlier YOLOv4 project are kept in [archive/](archive/).
 
 ## Where these projects come from
 
@@ -40,7 +42,7 @@ data handling, honest evaluation, and written conclusions.
 | 02 | Pandas Exercises | 2025 | |
 | 03 | [classification_exercise](https://colab.research.google.com/drive/14X-Tvi2K04lv7tZECV4RYPhGXP2oSV5o) | 2021 | |
 | 04 | [ML (linear regression)](https://colab.research.google.com/drive/1JTrgXCa9iDnQK9mUGuafaswzuoKFN_3l) | 2024 | |
-| 05 | Action recognition with MediaPipe (local Jupyter) | 2022 | TensorFlow → PyTorch; MediaPipe Holistic → Pose Landmarker (Tasks API); slope features → angles; random split → cross-view split |
+| 05 | [Action recognition with MediaPipe](archive/) (local Jupyter) | 2022 | TensorFlow → PyTorch; MediaPipe Holistic → Pose Landmarker (Tasks API); slope features → angles; random split → cross-view split |
 | 06 | [DIP](https://colab.research.google.com/drive/1TrbEyNfJZsqH-e8prW-5EQ9o5AJ6r0fJ) | 2025 | Added PSNR scoring, filter comparisons and a working notch filter |
 | 07 | [grand-cam](https://colab.research.google.com/drive/15xi0BKoBPQ5eHLDv-mtQlqF1ldm6U64p) | 2023 | Keras Xception → Grad-CAM written from scratch in PyTorch; added the deletion test |
 

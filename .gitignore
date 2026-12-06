@@ -2,3 +2,5 @@ data/*.csv
 .ipynb_checkpoints/
 __pycache__/
 *.pkl
+data/*.npz
+models/

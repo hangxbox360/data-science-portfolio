@@ -5,3 +5,10 @@ seaborn
 scikit-learn
 jinja2
 jupyterlab
+# computer vision notebooks (05-07)
+torch
+torchvision
+opencv-python<5
+mediapipe>=0.10.14
+scikit-image
+PyWavelets
